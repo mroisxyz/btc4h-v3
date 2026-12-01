@@ -3,9 +3,9 @@
 <!-- Intent: document badges, paper-money scope, strategy, and gates. -->
 <!-- Intent: state the 20-trade and 5% drawdown gate. -->
 
-![badge](https://make.fun/badge/btc-race-4h-20261201-1000.svg)
-![rank](https://make.fun/badge/btc-race-4h-20261201-1000/hanja/btc4h-v3-entry/rank.svg)
-![reward](https://make.fun/badge/btc-race-4h-20261201-1000/hanja/btc4h-v3-entry/reward.svg)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/mroisxyz/btc4h-v3/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/mroisxyz/btc4h-v3/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 This bot trades paper money only: it starts with 1,000 USDC of simulated capital and never touches real funds.
 
